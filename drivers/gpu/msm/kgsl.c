@@ -42,7 +42,7 @@
 #define CREATE_TRACE_POINTS
 #include "kgsl_power_trace.h"
 
-#include "../../../../../vendor/oplus/kernel/oplus_performance_5.10/mm/gloom/reserve_area.h"
+#include "../../../../sm7435-modules/oplus/kernel/oplus_performance_5.10/mm/gloom/reserve_area.h"
 
 #if IS_ENABLED(CONFIG_OPLUS_FEATURE_MM_OSVELTE)
 #include "sys-memstat.h"
