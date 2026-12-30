@@ -1,1 +1,1 @@
-../../kernel/oplus_cpu/cpufreq_effiency/cpufreq_effiency.h
+../../../sm7435-modules/oplus/kernel/cpu/cpufreq_effiency/cpufreq_effiency.h
